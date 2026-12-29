@@ -1,10 +1,1 @@
-# app-ads.txt de profane1260.github.io  (publicités des applications de ce développeur)
-#
-# À COMPLÉTER EN JANVIER : une fois le compte Google AdMob créé, remplacer la ligne d'exemple ci-dessous
-# par la ligne AdMob de ton compte. Dans AdMob : Applications > app-ads.txt > « Copier » : la ligne ressemble à
-#     google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-# où pub-XXXXXXXXXXXXXXXX est ton identifiant éditeur (Publisher ID, un « pub- » suivi de 16 chiffres).
-# La partie « f08c47fec0942fa0 » est toujours la même pour Google.
-# Ne garde qu'UNE ligne par vendeur, sans « # » devant, et efface cette explication si tu veux.
-#
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-8460813146741513, DIRECT, f08c47fec0942fa0
